@@ -1,14 +1,17 @@
+
 {
   "name": "rova-whatsapp-manager",
   "version": "1.0.0",
   "private": true,
-  "description": "ROVA Telegram control bot starter",
-  "main": "src/index.js",
+  "description": "ROVA Telegram Control Bot",
+  "main": "index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "start": "node index.js",
+    "dev": "node --watch index.js"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "dotenv": "^16.4.7",
     "grammy": "^1.35.0"
